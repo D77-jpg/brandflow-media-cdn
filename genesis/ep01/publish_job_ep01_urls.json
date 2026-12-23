@@ -1,0 +1,89 @@
+{
+  "brand": "Genesis Packaging (genesisbags.com)",
+  "social_handles": {
+    "instagram": "@genesis.bags.factory",
+    "threads": "@genesis.bags.factory",
+    "facebook": "genesisxiamenbags",
+    "pinterest": "genesisxiamenbags"
+  },
+  "campaign_id": "genesis_p01_one_factory_suite",
+  "issue_no": 1,
+  "scheduled_bj": "2026-12-28 21:30 (Pin 1: 22:00)",
+  "platforms": {
+    "instagram": {
+      "format": "reel_or_7slide_carousel",
+      "video": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/FINAL_02_short_ep01_9x16_1080x1920.mp4",
+      "cover": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/FINAL_03_cover_ep01_1080x1920.jpg",
+      "carousel_slides": [
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_01.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_02.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_03.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_04.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_05.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_06.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_07.jpg"
+      ],
+      "caption": "One factory. One color standard.\n\nA screen emits light and ink reflects it — and fabric uses Pantone TCX while box paper uses Pantone C or U. When jewelry or beauty brands buy velvet pouches from Factory A and rigid gift boxes from Factory B, undertone clash in daylight is almost guaranteed.\n\nSince 2014, our 5,000 sqm owned facility in Xiamen has operated both our in-house drawstring pouch workshop and our rigid box printing line under one roof:\n- Color-matched pouches, rigid boxes, ribbons, tissue & inserts (Delta E <= 2.0)\n- 300gsm+ high-density lined velvet & sulfur-free dye to prevent silver tarnish\n- MOQ 100 pcs (most factories start at 500 to 1,000)\n- Dedicated costing team: actual calculated quote within 1 hour once specs are ready\n- ISO 9001, FSC Chain of Custody & BSCI audited (certificate numbers on request)\n\nSend your dimensions, fabric preference and logo file via link in bio for a free artwork pre-flight check.\n\n#luxurypackaging #jewelrypackaging #custompouch #rigidbox #packagingmanufacturer #unboxingexperience #dtcbrand",
+      "first_comment": "Are you currently sourcing pouches and rigid boxes from separate suppliers, or under one roof? Share your product type below and we will suggest the right fabric and box pairing."
+    },
+    "facebook": {
+      "format": "reel_or_multi_photo",
+      "video": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/FINAL_02_short_ep01_9x16_1080x1920.mp4",
+      "cover": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/FINAL_03_cover_ep01_1080x1920.jpg",
+      "carousel_slides": [
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_01.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_02.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_03.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_04.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_05.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_06.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_07.jpg"
+      ],
+      "caption": "One factory. One color standard.\n\nBuying drawstring pouches from one vendor and rigid gift boxes from another leads to shade drift between fabric Pantone TCX and paper Pantone C/U — plus split lead times and double freight.\n\nSince 2014, Genesis Packaging (Xiamen) has manufactured custom fabric pouches, magnetic & drawer rigid boxes, and matched accessories under one 5,000 sqm roof:\n- Color consistency checked side by side within Delta E <= 2.0\n- 300gsm+ anti-shed velvet & sulfur-free dyes for fine jewelry\n- MOQ 100 pcs | Samples: 3-5 days (pouches), 5-7 days (boxes)\n- Dedicated costing team delivers an actual calculated quote within 1 hour\n\nExplore our custom packaging suites and technical buyer guides:\nhttps://genesisbags.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=launch_2612&utm_content=ep01_one_factory_suite\n\n#luxurypackaging #jewelrypackaging #custompouches #rigidgiftbox #oempackaging"
+    },
+    "threads": {
+      "format": "multi_photo_carousel",
+      "images": [
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_01.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_02.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_03.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_04.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_05.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_06.jpg",
+        "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_07.jpg"
+      ],
+      "caption": "The quietest unboxing mistake in jewelry & beauty: buying velvet pouches from Factory A (Pantone TCX) and rigid boxes from Factory B (Pantone C/U), then watching them clash in daylight.\n\nWe manufacture both under one 5,000 sqm roof in Xiamen since 2014 — MOQ 100 pcs, Delta E <= 2.0, samples in 3-7 days. Specs & buyer guides at genesisbags.com"
+    },
+    "youtube_shorts": {
+      "format": "short_video",
+      "video": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/FINAL_02_short_ep01_9x16_1080x1920.mp4",
+      "cover": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/FINAL_03_cover_ep01_1080x1920.jpg",
+      "title": "Custom Velvet Pouches & Rigid Gift Boxes Under One Roof | MOQ 100 #Shorts",
+      "description": "Stop splitting your jewelry or cosmetics packaging between separate pouch and box factories. Genesis (Xiamen) Bags Co., Ltd. has manufactured color-matched drawstring pouches (velvet, microfiber, satin, organic cotton, linen, organza), magnetic & sliding drawer rigid gift boxes, ribbons, hangtags and custom inserts under one 5,000 sqm roof since 2014.\n\n- Fabric Pantone TCX & paper Pantone C/U matched within Delta E <= 2.0\n- 300gsm+ anti-shed velvet & sulfur-free dyes to protect sterling silver\n- MOQ 100 pcs (most factories start at 500-1,000)\n- Dedicated costing team: actual calculated quote within 1 hour + free artwork check\n- ISO 9001, FSC Chain of Custody & BSCI audited (certificate numbers on request)\n\nRequest your calculated quote & free artwork check:\nhttps://genesisbags.com/?utm_source=youtube&utm_medium=organic_social&utm_campaign=launch_2612&utm_content=ep01_one_factory_suite\nEmail: sales@genesisbags.com | WhatsApp: +86 153 0600 1357\n\n#luxurypackaging #jewelrypackaging #customboxes #velvetpouch #packagingfactory",
+      "pinned_comment": "Pairing a velvet pouch with a magnetic box or sliding drawer box for your next collection? Drop your item dimensions below for exact sizing advice.",
+      "playlist": "Custom Luxury Packaging · Genesis Xiamen Studio"
+    },
+    "pinterest": {
+      "format": "pin_2x3",
+      "image": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/PIN_01_color_matched_suite_1000x1500.jpg",
+      "board": "Color-Matched Jewelry & Luxury Packaging Suites",
+      "title": "Color-Matched Custom Velvet Pouches & Rigid Gift Boxes | One-Stop MOQ 100 Packaging",
+      "description": "Eliminate shade mismatch between fabric pouches and rigid boxes by sourcing from one owned Xiamen manufacturer since 2014. We match fabric Pantone TCX and paper Pantone C/U within Delta E <= 2.0 across 300gsm+ velvet pouches, magnetic flip-top boxes, drawer boxes, ribbons and custom inserts. MOQ starts at 100 pcs with 3-7 day sampling and worldwide shipping. genesisbags.com",
+      "destination_link": "https://genesisbags.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=launch_2612&utm_content=ep01_one_factory_suite"
+    }
+  },
+  "media_delivery_mode": "permanent_https_cdn_urls",
+  "direct_file_urls": {
+    "FINAL_02_short_ep01_9x16_1080x1920.mp4": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/FINAL_02_short_ep01_9x16_1080x1920.mp4",
+    "FINAL_03_cover_ep01_1080x1920.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/FINAL_03_cover_ep01_1080x1920.jpg",
+    "PIN_01_color_matched_suite_1000x1500.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/PIN_01_color_matched_suite_1000x1500.jpg",
+    "YT_COVER_16x9_1920x1080.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/YT_COVER_16x9_1920x1080.jpg",
+    "slide_01.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_01.jpg",
+    "slide_02.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_02.jpg",
+    "slide_03.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_03.jpg",
+    "slide_04.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_04.jpg",
+    "slide_05.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_05.jpg",
+    "slide_06.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_06.jpg",
+    "slide_07.jpg": "https://d77-jpg.github.io/brandflow-media-cdn/genesis/ep01/slide_07.jpg"
+  }
+}

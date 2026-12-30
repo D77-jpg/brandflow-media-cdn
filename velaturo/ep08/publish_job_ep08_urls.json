@@ -90,6 +90,30 @@
       "destination_link": "https://velaturo.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=launch_2612&utm_content=velaturo_ep08_apartment_pov"
     }
   },
+  "audio_master": {
+    "engine": "ACE-Step 1.5 Turbo AIO (48kHz local royalty-free)",
+    "source_track": "velaturo_sunset_home_v1.flac",
+    "chorus_drop_aligned_to_sec": 6.5,
+    "lufs": -14.25,
+    "copyright_safe_for_business_accounts": true
+  },
+  "recommended_trending_audio_for_creator_accounts": [
+    {
+      "track": "original sound - Julia Marcum (@smajla 1.5M viral flip)",
+      "platform": "TikTok / IG Reels",
+      "drop_cue": "Start at 0:00 -> 6.5s chorus flip"
+    },
+    {
+      "track": "Home - Edward Sharpe & The Magnetic Zeros (acoustic chorus cut)",
+      "platform": "IG Reels / TikTok",
+      "drop_cue": "Align chorus entry to 6.5s visual flip"
+    },
+    {
+      "track": "Dreams - Fleetwood Mac (golden-hour chorus cut)",
+      "platform": "IG Reels / TikTok",
+      "drop_cue": "Align drum + vocal hook to 6.5s reveal"
+    }
+  ],
   "media_delivery_mode": "permanent_https_cdn_urls",
   "direct_file_urls": {
     "FINAL_02_reel_9x16_1080x1920.mp4": "https://d77-jpg.github.io/brandflow-media-cdn/velaturo/ep08/FINAL_02_reel_9x16_1080x1920.mp4",

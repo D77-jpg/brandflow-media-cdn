@@ -92,9 +92,9 @@
   },
   "audio_master": {
     "engine": "ACE-Step 1.5 Turbo AIO (48kHz local royalty-free)",
-    "source_track": "velaturo_sunset_home_v1.flac",
+    "source_track": "velaturo_sunset_home_v2.flac",
     "chorus_drop_aligned_to_sec": 6.5,
-    "lufs": -14.25,
+    "lufs": -15.06,
     "copyright_safe_for_business_accounts": true
   },
   "recommended_trending_audio_for_creator_accounts": [
